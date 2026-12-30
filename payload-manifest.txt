@@ -1,4 +1,4 @@
-version=0.8.0
+version=0.8.1
 url=https://github.com/gyhdd/HypixelOverlay/releases/download/public/overlay-payload.jar
-sha256=ab2963c918e8d9a966cfbe17219c6a5cb1739f45d4567d95461acb9692923a31
-size=163151
+sha256=9df98a8b703c25e133d9a853c74c236d033018dafb256e740184d7f4a3974ba2
+size=165947
