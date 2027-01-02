@@ -1,4 +1,4 @@
-version=0.9.13
-url=https://github.com/gyhdd/HypixelOverlay/releases/download/public/overlay-payload-0.9.13.jar
-sha256=7ffef0ffb22099cf2af5431fbc4487c9d5a084e218739b7ab24db1509342dd03
-size=217533
+version=0.9.14
+url=https://github.com/gyhdd/HypixelOverlay/releases/download/public/overlay-payload-0.9.14.jar
+sha256=4fd3ef6430e9f1a5e080ea3b2aceb92aa325ff35895bbbec173afba67a79b56a
+size=221296
