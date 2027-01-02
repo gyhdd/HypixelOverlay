@@ -1,4 +1,4 @@
-version=0.9.6
-url=https://github.com/gyhdd/HypixelOverlay/releases/download/public/overlay-payload-0.9.6.jar
-sha256=ff4fbc8f050d7649409dfaeee5fb51aaa047da223aea2478fd45a0e816ea0c07
-size=206908
+version=0.9.8
+url=https://github.com/gyhdd/HypixelOverlay/releases/download/public/overlay-payload-0.9.8.jar
+sha256=30bd34ca2efcf5edb37290db716e9366b135fe22f86c8acb73556d751a1161bd
+size=211823
