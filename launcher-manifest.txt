@@ -1,0 +1,4 @@
+version=1.2.3
+url=https://github.com/gyhdd/HypixelOverlay/releases/download/public/Hypixel-Overlay-WinUI-1.2.3.exe
+sha256=64e8f691b575f05b204ee8d3e10209ceb8710e32f1601bb4a45e0bbd9c5a2aa9
+size=122963968
